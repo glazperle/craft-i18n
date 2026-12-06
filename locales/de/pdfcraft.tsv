@@ -610,6 +610,7 @@
 	Close Other Tabs	Andere Tabs schließen
 	Close other tabs	Andere Tabs schließen
 	Close panel	Bereich schließen
+	Close panel window	Bereichsfenster schließen
 	Close Tab	Tab schließen
 	Close Tabs to the Right	Tabs rechts schließen
 	Close tabs to the right	Tabs rechts schließen
@@ -1822,6 +1823,8 @@ calendar weekday	Mo	Mo
 	Move out of parent tag	Aus übergeordnetem Tag verschieben
 	Move page	Seite verschieben
 	Move pages	Seiten verschieben
+	Move panel column	Bereichsspalte verschieben
+	Move panel window	Bereichsfenster verschieben
 	Move Tab Left	Tab nach links verschieben
 	Move Tab Right	Tab nach rechts verschieben
 	Move Tab to New Window	Tab in neues Fenster verschieben
@@ -2217,6 +2220,7 @@ animation effects	On	Ein
 	Pages: {k} of {n}	Seiten: {k} von {n}
 	Pan & zoom	Schwenken und Zoomen
 	Panel layout could not be restored: {error}	Die Bereichsanordnung konnte nicht wiederhergestellt werden: {error}
+	Panel Menu	Bereichsmenü
 	Panel move was not applied: {error}	Der Bereich wurde nicht verschoben: {error}
 	Panels	Bereiche
 	Paper & Ink	Papier & Tinte

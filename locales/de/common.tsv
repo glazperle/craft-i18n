@@ -198,7 +198,7 @@ theme	Appearance	Erscheinungsbild
 	Close (Esc)	Schließen (Esc)
 	Close All	Alle schließen
 	Close Panel	Bedienfeld schließen
-	Close panel window	Bereichsfenster schließen
+	Close panel window	Bedienfeldfenster schließen
 	Close {name}	{name} schließen
 	Close {tab}	{tab} schließen
 	Cmd	Cmd
@@ -717,8 +717,8 @@ theme	Appearance	Erscheinungsbild
 	Move	Verschieben
 	Move Down	Nach unten verschieben
 	Move Panel	Bedienfeld verschieben
-	Move panel column	Bereichsspalte verschieben
-	Move panel window	Bereichsfenster verschieben
+	Move panel column	Bedienfeldspalte verschieben
+	Move panel window	Bedienfeldfenster verschieben
 	Move tab group	Tab-Gruppe verschieben
 	Move Up	Nach oben verschieben
 	Multiply	Multiplizieren
@@ -813,7 +813,7 @@ theme	Appearance	Erscheinungsbild
 	Painting	Malen
 	Pane options	Ansichtsoptionen
 	Panel menu	Bedienfeldmenü
-	Panel Menu	Bereichsmenü
+	Panel Menu	Bedienfeldmenü
 	Panel Options…	Bedienfeldoptionen…
 	Panels	Bedienfelder
 	Paper	Papier
