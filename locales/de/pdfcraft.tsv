@@ -155,6 +155,7 @@
 	Add at least two files	Füge mindestens zwei Dateien hinzu
 	Add background	Hintergrund hinzufügen
 	Add background…	Hintergrund hinzufügen…
+	Add Bates numbering to files…	Bates-Nummerierung zu Dateien hinzufügen…
 	Add Bates numbering…	Bates-Nummerierung hinzufügen…
 	Add bookmark	Lesezeichen hinzufügen
 	Add callout	Text mit Hinweislinie hinzufügen
@@ -238,6 +239,7 @@
 	Advanced search…	Erweiterte Suche…
 	Advanced…	Erweitert…
 	After Sign, enter the OTT code from the mSzafir app in CloudSigner's window and approve the signature in the app. With CloudSigner's persistent OTT code on, the code is asked for only once every few minutes.	Gib nach „Signieren“ den OTT-Code aus der mSzafir-App im Fenster von CloudSigner ein und bestätige die Signatur in der App. Mit dem dauerhaften OTT-Code in CloudSigner wird der Code nur alle paar Minuten abgefragt.
+	AI	KI
 	AI Assistant	KI-Assistent
 	AI assistant	KI-Assistent
 	AI chat isn't available in the web build; use the desktop app or CLI.	KI-Chat gibt es nicht im Web-Build; Desktop-App oder CLI verwenden.
@@ -442,6 +444,7 @@
 	CAdES signature (.p7m, .p7s)	CAdES-Signatur (.p7m, .p7s)
 	CAdES signature envelope	CAdES-Signaturumschlag
 	Calculation order	Berechnungsreihenfolge
+	Calendar	Kalender
 	Calibrate from two points	Anhand zweier Punkte kalibrieren
 	Calibrate screen	Bildschirm kalibrieren
 	Calibrate…	Kalibrieren…
@@ -2971,6 +2974,7 @@ key	Shift	Umschalt
 	Shrink oversized pages	Übergroße Seiten verkleinern
 	Shrink the page content to make room for the header and footer	Seiteninhalt verkleinern, damit Kopf- und Fußzeile Platz haben
 	Side by side	Nebeneinander
+	Side panel	Seitenleiste
 	Side panels	Seitenleisten
 	Sienna	Sienna
 	Sign	Signieren
@@ -3141,6 +3145,8 @@ certificate	Subject	Zertifikatsinhaber
 	Switch page theme	Seitendesign wechseln
 	Switch the scanner off and on again, wait until it is ready, then choose Continue.	Schalten Sie den Scanner aus und wieder ein und warten Sie, bis er bereit ist. Wählen Sie dann „Weiter scannen“.
 	Switch the scanner off and on again, wait until it is ready, then choose Try again.	Schalten Sie den Scanner aus und wieder ein und warten Sie, bis er bereit ist. Wählen Sie dann „Erneut versuchen“.
+	Switch theme	Design wechseln
+	Switch to document	Zum Dokument wechseln
 	Switch to List view to change the pages it takes.	Wechsle zur Listenansicht, um die übernommenen Seiten zu ändern.
 	Switch to two-page view first to show the cover page	Wechsle zuerst zur Doppelseitenansicht, um das Deckblatt anzuzeigen
 	System default	Systemstandard
@@ -3605,6 +3611,7 @@ calendar weekday	Th	Do
 	To:	Bis:
 	Today	Heute
 	Today: {date}	Heute: {date}
+	Toggle fit	Ganze Seite / Seitenbreite umschalten
 	Toggle fit page / fit width	Ganze Seite / Seitenbreite umschalten
 	Token  ·  	Token  ·  
 	Token PIN	Token-PIN
@@ -3614,6 +3621,7 @@ calendar weekday	Th	Do
 	Too many spot inks to separate: {names}	Zu viele Volltonfarben zum Separieren: {names}
 	Too many windows are open	Es sind zu viele Fenster geöffnet
 	Took too long to read	Took too long to read
+	Tool group	Werkzeuggruppe
 	Tools panel side	Seite des Werkzeugbereichs
 	Tools shown in All tools	Werkzeuge in „Alle Werkzeuge“
 	Tooltip	Tooltip

@@ -271,7 +271,6 @@ file-filter	All readable files	Alle lesbaren Dateien
 	All Scripts	Alle Schriftsysteme
 	All Text Objects	Alle Textobjekte
 	All the art	Die gesamte Grafik
-	All Tools	Alle Werkzeuge
 @msg	already editing a pattern	es wird bereits ein Muster bearbeitet
 	Alt:	Alt-Text:
 	Alter Paths for Appearance	Pfade für das Aussehen anpassen
@@ -3834,7 +3833,6 @@ axis	Vertical	Vertikal
 	View Artboard Only	Nur Zeichenfläche anzeigen
 	View Opacity Mask	Deckkraftmaske anzeigen
 	View PDF after saving	PDF nach dem Speichern anzeigen
-	View {n}	Ansicht {n}
 	View:	Ansicht:
 	Viewing Angle:	Blickwinkel:
 	Viewing Distance:	Betrachtungsabstand:

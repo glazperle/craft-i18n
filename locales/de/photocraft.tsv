@@ -2130,7 +2130,6 @@ fontWeight	Regular	Normal
 	Response curve	Reaktionskurve
 	Restore All	Alle wiederherstellen
 	Restore All Frames	Alle Frames wiederherstellen
-	Restore Defaults	Standardwerte wiederherstellen
 	Restore Frame	Frame wiederherstellen
 	Restore Original Edge	Ursprüngliche Kante wiederherstellen
 	Restore original size	Originalgröße wiederherstellen
@@ -2255,7 +2254,6 @@ smartSvg	Save to the opened SVG file. Each saved change becomes one undo step in
 	Scrubby Zoom	Schleppzoom
 	Seafoam	Meeresschaum
 	Search Brushes	Pinsel suchen
-	Search commands	Befehle suchen
 	Search commands, tools and panels…	Befehle, Werkzeuge und Bedienfelder suchen…
 	Search fonts	Schriften suchen
 	Search settings…	Einstellungen durchsuchen…
