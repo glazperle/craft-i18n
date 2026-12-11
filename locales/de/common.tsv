@@ -56,7 +56,6 @@
 	All Layers	Alle Ebenen
 	All pages	Alle Seiten
 	All Slices	Alle Slices
-	All Tools	Alle Werkzeuge
 	Alpha	Alpha
 	Alt	Alt
 	Always	Immer
@@ -231,7 +230,6 @@ theme	Appearance	Erscheinungsbild
 	Columns:	Spalten:
 	Combine	Zusammenführen
 	Command	Befehl
-	Commands	Befehle
 	Commands:	Befehle:
 	Comment	Kommentar
 	Comments	Kommentare
@@ -433,7 +431,6 @@ theme	Appearance	Erscheinungsbild
 	Find	Suchen
 	Find and Replace	Suchen und Ersetzen
 	Find Next	Weitersuchen
-	Find Previous	Rückwärts suchen
 	Find:	Suchen:
 	Find…	Suchen…
 	Fine Dots	Feine Punkte
@@ -535,7 +532,6 @@ theme	Appearance	Erscheinungsbild
 	Hollow	Hohl
 	Home	Start
 	Horizontal	Horizontal
-	Horizontal ruler	Horizontales Lineal
 	Horizontal scale	Horizontale Skalierung
 	Horizontal scroll bar	Horizontale Bildlaufleiste
 	Horizontally	Horizontal
@@ -938,7 +934,6 @@ theme	Appearance	Erscheinungsbild
 	Rename Group…	Gruppe umbenennen…
 	Rename Style	Format umbenennen
 	Rename…	Umbenennen…
-	Reopen	Wieder öffnen
 	Repeat	Wiederholen
 	Replace	Ersetzen
 	Replace:	Ersetzen:
@@ -955,9 +950,7 @@ theme	Appearance	Erscheinungsbild
 	Resize views	Ansichtsgrößen ändern
 	Resolution	Auflösung
 	Resolution:	Auflösung:
-	Resolve	Erledigen
 	Restore	Wiederherstellen
-	Restore Defaults	Standardwerte wiederherstellen
 	Result	Ergebnis
 	Resume	Fortsetzen
 	Reveal in Finder	Im Finder anzeigen
@@ -1012,8 +1005,6 @@ theme	Appearance	Erscheinungsbild
 	Scroll right	Bildlauf nach rechts
 	Scroll up	Bildlauf nach oben
 	Search	Suchen
-	Search commands	Befehle suchen
-	Search commands, tools and panels…	Befehle, Werkzeuge und Bedienfelder suchen…
 	Search Tools	Werkzeuge suchen
 	Security	Sicherheit
 	Segments	Segmente
@@ -1222,7 +1213,6 @@ theme	Appearance	Erscheinungsbild
 	Version {version}	Version {version}
 	Vertical	Vertikal
 	Vertical Alignment	Vertikale Ausrichtung
-	Vertical ruler	Vertikales Lineal
 	Vertical scroll bar	Vertikale Bildlaufleiste
 	Vertical Type Tool	Vertikaler-Text-Werkzeug
 	Vertically	Vertikal
@@ -1230,7 +1220,6 @@ theme	Appearance	Erscheinungsbild
 	Vibrance	Dynamik
 	Video	Video
 	View	Ansicht
-	View {n}	Ansicht {n}
 	Violet	Violett
 	Visibility	Sichtbarkeit
 	Vivid Light	Deutliches Licht

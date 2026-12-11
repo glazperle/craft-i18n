@@ -370,6 +370,7 @@
 	Combine	Kombinieren
 	Combine Documents	Dokumente kombinieren
 	Combo Box Content Control	Kombinationsfeld-Inhaltssteuerelement
+	Commands	Befehle
 	Commas	Kommas
 	Comments beside each page and tracked changes in PDFs, prints and images; a comment list at the end of web pages, Markdown and text.	Kommentare neben jeder Seite und nachverfolgte Änderungen in PDFs, Ausdrucken und Bildern; eine Kommentarliste am Ende von Webseiten, Markdown und Text.
 	Comments Pane	Kommentarbereich
@@ -678,6 +679,7 @@
 	Filter Recipients	Empfänger filtern
 	Find in list:	In Liste suchen:
 	Find Next Editable Region	Nächsten bearbeitbaren Bereich suchen
+	Find Previous	Rückwärts suchen
 	Find Recipient	Empfänger suchen
 	Find What Expression	Suchausdruck
 	Find What Text	Suchtext
@@ -1518,6 +1520,7 @@
 	Reset to Normal	Auf Standard zurücksetzen
 	Reset\nGraphic	Grafik\nzurücksetzen
 	Resize Table by Dragging	Tabellengröße durch Ziehen ändern
+	Resolve	Erledigen
 	Resolved	Erledigt
 	Restart at 1	Bei 1 neu beginnen
 	Restart Each Page	Auf jeder Seite neu beginnen
